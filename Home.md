@@ -6,3 +6,12 @@ Willatendo
 Backporter and Translator:
 Lambdaraptor
 
+Models
+Willatendo:
+Nautilus,
+Palaeoniscum,
+Procompsognathus,
+Rhinesuchus
+
+Lambdaraptor:
+Carnotaurus
