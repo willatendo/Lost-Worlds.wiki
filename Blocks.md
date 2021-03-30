@@ -2,6 +2,9 @@ Blocks in the Lost Worlds Mod (EA 6)
 
 - Copper Ore
 - Stone Fossil
+- Exposed Stone Fossil
+- Plastered Stone Fossil
+- Fossil Cleaner
 - Oak Archaeology Table
 - Stripped Oak Archaeology Table
 - Birch Archaeology Table
@@ -14,3 +17,42 @@ Blocks in the Lost Worlds Mod (EA 6)
 - Stripped Acacia Archaeology Table
 - Dark Oak Archaeology Table
 - Stripped Dark Oak Archaeology Table
+- Volcanic Rock
+- Volcanic Rock Stairs
+- Volcanic Rock Slab
+- Volcanic Rock Wall
+- Polished Volcanic Rock
+- Polished Volcanic Rock Stairs
+- Polished Volcanic Rock Slab
+- Volcanic Ash
+- Permian Sand
+- Permian Stone
+- Permian Stone Stairs
+- Permian Stone Slab
+- Permian Cobblestone
+- Permian Cobblestone Stairs
+- Permian Cobblestone Slab
+- Permian Cobblestone Wall
+- Light Concrete
+- Light Concrete Stairs
+- Light Concrete Slab
+- Light Concrete Wall
+- Light Concrete Pressure Plate
+- Light Concrete Button
+- Polished Light Concrete
+- Polished Light Concrete Stairs
+- Polished Light Concrete Slab
+- Wooden Planks
+- Wooden Planks Stairs
+- Wooden Planks Slab
+- Wooden Planks Fence 
+- Wooden Planks Fence Gate
+- Wooden Planks Pressure Plate
+- Wooden Planks Button
+- Refined Wooden Planks
+- Refined Wooden Planks Stairs
+- Refined Wooden Planks Slab
+- Refined Wooden Planks Fence 
+- Refined Wooden Planks Fence Gate
+- Refined Planks Pressure Plate
+- Refined Wooden Planks Button
