@@ -72,3 +72,38 @@ Blocks in the Lost Worlds Mod (EA 6)
 - Metal Fence
 - Clear Glass
 - Clear Glass Pane
+- Tinted Glass
+- Tinted Glass Pane
+- Red Glass
+- Red Glass Pane
+- Orange Glass
+- Orange Glass Pane
+- Yellow Glass
+- Yellow Glass Pane
+- Lime Glass
+- Lime Glass Pane
+- Green Glass
+- Green Glass Pane
+- Cyan Glass
+- Cyan Glass Pane
+- Light Blue Glass
+- Light Blue Glass Pane
+- Blue Glass
+- Blue Glass Pane
+- Purple Glass
+- Purple Glass Pane
+- Magenta Glass
+- Magenta Glass Pane
+- Pink Glass
+- Pink Glass Pane
+- Brown Glass
+- Brown Glass Pane
+- Shaded Glass 
+- Shaded Glass Pane
+- Thatch Block
+- Outdoor Toilet Door
+- Glass Shop Door
+- Visitor Centre Door
+- Innovation Centre Door
+- Security Door
+- Back Door
