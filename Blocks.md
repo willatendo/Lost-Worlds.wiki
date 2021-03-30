@@ -56,3 +56,10 @@ Blocks in the Lost Worlds Mod (EA 6)
 - Refined Wooden Planks Fence Gate
 - Refined Planks Pressure Plate
 - Refined Wooden Planks Button
+- Pavement
+- Pavement Slope
+- Raised Pavement
+- Gravel Road
+- Raised Gravel Road
+- Dirt Road
+- Raised Dirt Road
