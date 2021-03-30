@@ -4,7 +4,7 @@ Blocks in the Lost Worlds Mod (EA 6)
 - Stone Fossil
 - Oak Archaeology Table
 - Stripped Oak Archaeology Table
-- Oak Archaeology Table
-- Stripped Oak Archaeology Table
-- Oak Archaeology Table
-- Stripped Oak Archaeology Table
+- Birch Archaeology Table
+- Stripped Birch Archaeology Table
+- Spruce Archaeology Table
+- Stripped Spruce Archaeology Table
