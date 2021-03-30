@@ -63,3 +63,12 @@ Blocks in the Lost Worlds Mod (EA 6)
 - Raised Gravel Road
 - Dirt Road
 - Raised Dirt Road
+- Paved Road
+- Raised Paved Road
+- Dirt Road
+- Tile
+- Tile Stairs
+- Tile Slab
+- Metal Fence
+- Clear Glass
+- Clear Glass Pane
