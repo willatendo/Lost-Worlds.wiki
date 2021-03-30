@@ -1,9 +1,54 @@
-Items in the Lost Worlds Mod (EA 5.75)
+Items in the Lost Worlds Mod (EA 6)
 - Brush
 - Wet Paper
+- Fossil
 - Procompsognathus Bone
 - Procompsognathus DNA
 - Procompsognathus Egg
 - Procompsognathus Baby
 - Raw Procompsognathus Meat
 - Cooked Procompsognathus Meat
+- Procompsognathus Spawn Egg
+- Palaeoniscum Bone
+- Palaeoniscum DNA
+- Palaeoniscum Spawn
+- Palaeoniscum bucket
+- Palaeoniscum
+- Cooked Palaeoniscum
+- Palaeoniscum Spawn Egg
+- Palaeoniscum Bucket
+- Nautilus DNA
+- Nautilus Spawn
+- Nautilus Spawn Bucket
+- Nautilus Tentical
+- Cooked Nautilus Tentical
+- Nautilus Spawn Egg
+- Nautilus Bucket
+- Rhinesuchus Bone
+- Rhinesuchus DNA
+- Rhinesuchus Spawn
+- Rhinesuchus Spawn Bucket
+- Raw Rhinesuchus
+- Cooked Rhinesuchus
+- Rhinesuchus Spawn Egg
+- Copper Ingot
+- Copper Nugget
+- Oil Bucket
+- Molten Plastic Bucket
+- Copper Wire
+- Computer Fan
+- Computer Screen
+- Computer Frame
+- Computer Storage Port
+- Motherboard
+- CPU
+- RAM
+- Music Disc (Welcome to Jurassic Park)
+- Storage Disc
+- Broken Crystal Scarab Gem
+- Crystal Scarab Gem
+- Crystal Scarab Sword
+- Crystal Scarab Shovel
+- Crystal Scarab Pickaxe
+- Crystal Scarab Axe
+- Crystal Scarab Hoe
