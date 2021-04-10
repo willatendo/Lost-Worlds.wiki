@@ -17,4 +17,4 @@ Procompsognathus,
 Rhinesuchus
 
 Lambdaraptor:
-Carnotaurus
+Carnotaurus and Tyrannosaurus
