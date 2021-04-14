@@ -5,16 +5,4 @@ Note: Some information comes from latest Alpha (Dev only)
 Main Developer:
 Willatendo
 
-Backporter and Translator:
-Lambdaraptor
-
-Models:
-
-Willatendo:
-Nautilus,
-Palaeoniscum,
-Procompsognathus,
-Rhinesuchus
-
-Lambdaraptor:
-Carnotaurus and Tyrannosaurus
+All Models are a combined effort of Jooji and Lambdaraptor49
