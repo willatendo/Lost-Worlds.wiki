@@ -2,7 +2,5 @@ Welcome to the official Lost-Worlds wiki on GitHub! Here, you can find everythin
 
 Note: Some information comes from latest Alpha (Dev only)
 
-Main Developer:
-Willatendo
-
-All Models are a combined effort of Jooji and Lambdaraptor49
+Main Developer: Willatendo
+3d Artists: Jooji, Dapper Dino (Raptor Rex), and bAbA
