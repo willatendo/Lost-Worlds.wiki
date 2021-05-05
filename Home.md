@@ -1,7 +1,11 @@
-Welcome to the official Lost-Worlds wiki on GitHub! Here, you can find everything you need to know about the Lost Worlds mod for Minecraft 1.16.5! The Lost Worlds mod can be downloaded on CurseForge.
+Welcome to the official Lost-Worlds wiki on GitHub! Here, you can find everything you need to know about the Lost Worlds mod for Minecraft 1.16.5! The Lost Worlds mod can be downloaded on CurseForge & Planet Minecraft. Any other sites have zero permission and you may download a virus. 
 
-Note: Some information comes from latest Alpha (Dev only)
-
-Main Developer: Willatendo
-
-3d Artists: Jooji, Dapper Dino (Raptor Rex), and bAbA
+Mod Team:
+* Lead Developer:
+  * Willatendo
+* 3d Artists:
+  * Jooji
+  * Dapper Dino (Raptor Rex)
+  * bAbA
+* Item and Block Textures:
+  * Emilosaurus65
