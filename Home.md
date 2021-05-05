@@ -9,3 +9,5 @@ Mod Team:
   * bAbA
 * Item and Block Textures:
   * Emilosaurus65
+
+Help develop the mod by making a branch of this mod, delete everything unnecessary. Help with anything on this list: https://trello.com/b/NK7Xs5eh/lost-worlds
