@@ -1,4 +1,4 @@
-# May 7, 2021:
+## May 7, 2021:
 Log date: 3/12 --- Day of Hell ---
 I find myself in the middle of an expansive desert. I feel ill.
 I don't think touching that book was such a good idea now.
