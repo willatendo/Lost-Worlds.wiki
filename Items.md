@@ -1,54 +1,37 @@
-Items in the Lost Worlds Mod (EA 6)
-- Brush
-- Wet Paper
-- Fossil
-- Procompsognathus Bone
-- Procompsognathus DNA
-- Procompsognathus Egg
-- Procompsognathus Baby
-- Raw Procompsognathus Meat
-- Cooked Procompsognathus Meat
-- Procompsognathus Spawn Egg
-- Palaeoniscum Bone
-- Palaeoniscum DNA
-- Palaeoniscum Spawn
-- Palaeoniscum bucket
-- Palaeoniscum
-- Cooked Palaeoniscum
-- Palaeoniscum Spawn Egg
-- Palaeoniscum Bucket
-- Nautilus DNA
-- Nautilus Spawn
-- Nautilus Spawn Bucket
-- Nautilus Tentical
-- Cooked Nautilus Tentical
-- Nautilus Spawn Egg
-- Nautilus Bucket
-- Rhinesuchus Bone
-- Rhinesuchus DNA
-- Rhinesuchus Spawn
-- Rhinesuchus Spawn Bucket
-- Raw Rhinesuchus
-- Cooked Rhinesuchus
-- Rhinesuchus Spawn Egg
-- Copper Ingot
-- Copper Nugget
-- Oil Bucket
-- Molten Plastic Bucket
-- Copper Wire
-- Computer Fan
-- Computer Screen
-- Computer Frame
-- Computer Storage Port
-- Motherboard
-- CPU
-- RAM
-- Music Disc (Welcome to Jurassic Park)
-- Storage Disc
-- Broken Crystal Scarab Gem
-- Crystal Scarab Gem
-- Crystal Scarab Sword
-- Crystal Scarab Shovel
-- Crystal Scarab Pickaxe
-- Crystal Scarab Axe
-- Crystal Scarab Hoe
+There are a plethora of new items added to the Lost Worlds mod! Click on each one to get a better look at it!
+
+* Leather Brush
+* Iron Brush
+* Gold Brush
+* Diamond Brush
+* Wet Paper
+* Field Guide
+* Empty Syringe
+* Blood Syringe
+* Empty Vile
+* Blood Vile
+* Permian Time Book
+* Jurassic Time Book
+* Time Lord's Staff
+* Fern Litter
+* Cooked Fern Litter
+* Cycad Seeds
+* Osmunda Seeds
+* Duisbergia Seeds
+* Cephalotaxus Seeds
+* Lycophyta Seeds
+* Dillhoffia Seeds
+* Paleo Salad
+* DNAs
+* DNA Discs
+* Spawns
+* Spawn Buckets
+* Meats
+* Cooked Meats
+* Fish Buckets
+* Spawn Eggs
+* Mud Ball
+* Copper Ingot
+* Copper Nugget
+* Copper Wire
+* Computer Fan
