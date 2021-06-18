@@ -1,1 +1,0 @@
-Eggs are an important part of the Lost Worlds Mod. Upon creating, they can be placed in an exhibit on a NESTING BLOCK. About 3 Minecraft days later, the eggs will hatch.
