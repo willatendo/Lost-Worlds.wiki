@@ -1,0 +1,34 @@
+The Lost World mod adds a plethora of building blocks to help build exibits and an authentic Jurassic Park or Jurassic World. All have unique textures and fit well with Jurassic Park/World builds.
+
+The building blocks can be split into 6 different categories. Walls and Foundations, Roads and Paths, Roofing, Glass, Coloured Blocks, and Other.
+
+Wall and Foundations:
+* Light Concrete - Block, Stairs, Slab, Wall, Pressure Plate, Button
+* Dark Concrete - Block, Stairs, Slab, Wall, Pressure Plate, Button
+* Wooden Planks - Block, Stairs, Slab, Fence, Fence Gate, Pressure Plate, Button
+* Refined Wooden Planks - Block, Stairs, Slab, Fence, Fence Gate, Pressure Plate, Button
+
+Road and Paths:
+* Pavement - Block, Slope, Raised
+* Gravel Road - Block, Raised
+* Dirt Road - Block, Raised
+* Paved Road - Block, Raised
+
+Roofing:
+* Tile - Block, Stairs, Slab
+* Thatch - Block
+
+Glass:
+* Clear Glass - Clear, 16 Colours
+* Tinted Glass
+* Shaded Glass
+
+Coloured Block:
+* Decoration Blocks - 16 Colours
+
+Doors:
+* Outdoor Toilet Door
+* Glass Shop Door
+* Visitor Centre Door
+* Security Door
+* Back Door
