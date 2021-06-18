@@ -19,4 +19,27 @@ The process in this mod is fairly simple and straightforward, once you get the h
 # Caring For Prehistoric Creatures:
 
 (Coming Alpha 11)
-Prehistoric Creatures require quite a bit of work if they are in captivity. They will need to be fed, cleaned up after, and given water. Prehistoric Creatures will die if their conditions are not met. Feeding can be as simple as occasionally leading a cow into a carnivore's enclosure, or if they are smaller, then by hand feeding them or using a feeding trough. For herbivorous, any feeding trough stuffed with leaves and other foliage will do. Placing ferns in the enclose can provide food for smaller creatures and leaves for sauropods will be good. In the wild, they are much more self-sufficient, being able to eat wild animals and getting to shrubs is always good. Happy dinosaurs will, on occasion, breed. Making nests and laying eggs will become a norm if a dinosaur is happy. In captivity, eggs are a sign of a happy dinosaur and they should be cleaned up to prevent overpopulation. You can also make a dinosaur infertile.
+
+### Overview:
+Prehistoric Creatures require quite a bit of work if they are in captivity. They will need to be fed, cleaned up after, and given water. Prehistoric Creatures will die if their conditions are not met. 
+
+### Feeding:
+Feeding can be as simple as occasionally leading a cow into a carnivore's enclosure, or if they are smaller, then by hand feeding them or using a feeding trough. For herbivorous, any feeding trough stuffed with leaves and other foliage will do. Placing ferns in the enclose can provide food for smaller creatures and leaves for sauropods will be good. 
+
+### Water:
+Water is an important part of any animal's well being. Dinosaurs need access to water in order to survive. Any lake will do.
+
+### Breeding:
+Happy creatures will, on occasion, breed. Making nests and laying eggs will become a norm if creatures is happy. In captivity, eggs are a sign of a happy creatures and they should be cleaned up to prevent overpopulation. You can also make creatures infertile by giving them pills. 
+
+### Sickness:
+Creatures can easily become infected. Weather in the wild or in captivity, they need to be well taken care of. Sickly dinosaurs have a short life time with some illnesses being deadly to the dinosaurs. Illness can be caught if they are walking on poop. They can also randomly get infections. Using pills, they can be cured.
+
+### Happiness:
+Creatures can be happy or unhappy. Unhappy creatures will not live as long and can get sick.
+
+### Wild Creatures:
+In the wild, they are much more self-sufficient, being able to eat wild animals and getting to shrubs is always good. Happy dinosaurs will, on occasion, breed. Making nests and laying eggs will become a norm if a dinosaur is happy.
+
+### Death
+Though it is sad, creatures will not live forever. After reaching a certain age, creatures will die. They will also die if improperly taken care of.
