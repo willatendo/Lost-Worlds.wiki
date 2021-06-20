@@ -6,7 +6,7 @@ The process in this mod is fairly simple and straightforward, once you get the h
 
 2. Step two is fairly simple, too. Using a Fossil Cleaner, place a water bucket and plastered fossil to clean it. This will take 50 seconds. After 5 seconds, you'll get a random fossil. Note: one water bucket will clean 3.5 items. Also note: the machine only has one output. You should keep on top of it to make sure you get the max use out of a water bucket.
 
-![](https://i.postimg.cc/Dwvmc4NW/2021-06-20-00-26-18.png)
+![A example of a Fossil Cleaner in a house powered by a redstone torch.](https://imagizer.imageshack.com/v2/854x480q90/922/E7O3Rg.png)
 
 3. Step three will most likely be the most annoying set in the process that will take many fossils. Using the Fossil Grinder, grind up fossils into Soft Tissue. However, 75% of the time, the fossil will not have Soft Tissue and turn into Ground Fossil. This machine only has one output, too. You'll need to keep on top of it. All in all, this process takes 15 seconds.
 
