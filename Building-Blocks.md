@@ -8,6 +8,14 @@ Wall and Foundations:
 * Wooden Planks - Block, Stairs, Slab, Fence, Fence Gate, Pressure Plate, Button
 * Refined Wooden Planks - Block, Stairs, Slab, Fence, Fence Gate, Pressure Plate, Button
 
+![](https://imagizer.imageshack.com/v2/854x480q90/924/gDW9bm.png)
+
+Light Concrete
+
+![](https://imagizer.imageshack.com/v2/854x480q90/924/JWTbZ3.png)
+
+Dark Concrete
+
 Road and Paths:
 * Pavement - Block, Slope, Raised
 * Gravel Road - Block, Raised
