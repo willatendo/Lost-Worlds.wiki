@@ -20,6 +20,9 @@ A example of a Fossil Grinder and DNA Extractor in a house powered by a redstone
 
 6. Step six is the second last step, which is simply in a DNA Injector, place the DNA Disc and a chicken's egg and after 3 seconds, you'll get an egg or spawn. This will damage the disc by one.
 
+![](https://imagizer.imageshack.com/v2/854x480q90/924/33SpfN.png)
+A example of two Analysers and DNA Injectors in a house powered by a redstone torches.
+
 7. Step seven is as simple as getting a nesting block and placing an egg on a nesting block. Like a turtle's egg, it will hatch over the course of about 4-5 days. Like Vanilla turtle eggs, it can take up to 8 days, though it is rare.
 
 # Caring For Prehistoric Creatures:
