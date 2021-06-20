@@ -25,6 +25,9 @@ A example of two Analysers and DNA Injectors in a house powered by a redstone to
 
 7. Step seven is as simple as getting a nesting block and placing an egg on a nesting block. Like a turtle's egg, it will hatch over the course of about 4-5 days. Like Vanilla turtle eggs, it can take up to 8 days, though it is rare.
 
+![](https://imagizer.imageshack.com/v2/854x480q90/923/x55bQ7.png)
+An example of a hatchery with Liaoningosaurus eggs. 
+
 # Caring For Prehistoric Creatures:
 
 (Coming Alpha 11)
