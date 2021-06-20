@@ -4,7 +4,9 @@ The building blocks can be split into 6 different categories. Walls and Foundati
 
 Wall and Foundations:
 * Light Concrete - Block, Stairs, Slab, Wall, Pressure Plate, Button
+* Polished Light Concrete - Block, Stairs, Slab
 * Dark Concrete - Block, Stairs, Slab, Wall, Pressure Plate, Button
+* Polished Dark Concrete - Block, Stairs, Slab
 * Wooden Planks - Block, Stairs, Slab, Fence, Fence Gate, Pressure Plate, Button
 * Refined Wooden Planks - Block, Stairs, Slab, Fence, Fence Gate, Pressure Plate, Button
 
@@ -12,9 +14,17 @@ Wall and Foundations:
 
 Light Concrete
 
+![](https://imagizer.imageshack.com/v2/854x480q90/924/JafyoK.png)
+
+Polished Light Concrete
+
 ![](https://imagizer.imageshack.com/v2/854x480q90/924/JWTbZ3.png)
 
 Dark Concrete
+
+![](https://imagizer.imageshack.com/v2/854x480q90/922/AVCJjH.png)
+
+Polished Dark Concrete
 
 Road and Paths:
 * Pavement - Block, Slope, Raised
