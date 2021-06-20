@@ -84,9 +84,17 @@ Tinted and Shaded Glass
 Coloured Block:
 * Decoration Blocks - 16 Colours
 
+![](https://imagizer.imageshack.com/img924/6453/g4YutK.png)
+
+Decoration Blocks
+
 Doors:
 * Outdoor Toilet Door
 * Glass Shop Door
 * Visitor Centre Door
 * Security Door
 * Back Door
+
+![](https://imagizer.imageshack.com/img924/8408/p3YmOk.png)
+
+Doors
