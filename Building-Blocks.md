@@ -73,6 +73,14 @@ Glass:
 * Tinted Glass
 * Shaded Glass
 
+![](https://imagizer.imageshack.com/img924/6324/typnn9.png)
+
+Clear Glass and 16 Colours
+
+![](https://imagizer.imageshack.com/img924/5861/F4RmmW.png)
+
+Tinted and Shaded Glass
+
 Coloured Block:
 * Decoration Blocks - 16 Colours
 
