@@ -26,6 +26,14 @@ Dark Concrete
 
 Polished Dark Concrete
 
+![](https://imagizer.imageshack.com/v2/854x480q90/922/etXE3f.png)
+
+Wooden Planks
+
+![](https://imagizer.imageshack.com/v2/854x480q90/924/TWNALg.png)
+
+Refined Wooden Planks
+
 Road and Paths:
 * Pavement - Block, Slope, Raised
 * Gravel Road - Block, Raised
