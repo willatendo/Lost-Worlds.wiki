@@ -60,6 +60,14 @@ Roofing:
 * Tile - Block, Stairs, Slab
 * Thatch - Block
 
+![](https://imagizer.imageshack.com/img924/2111/pM4Yy0.png)
+
+Tile
+
+![](https://imagizer.imageshack.com/img922/4973/RpONC0.png)
+
+Thatch
+
 Glass:
 * Clear Glass - Clear, 16 Colours
 * Tinted Glass
