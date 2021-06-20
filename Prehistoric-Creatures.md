@@ -12,6 +12,8 @@ The process in this mod is fairly simple and straightforward, once you get the h
 
 4. Step four is fairly straightforward. In a DNA Extractor, place soft tissue and a vile and after 3 seconds, you'll get DNA. 
 
+
+
 5. Step five is straightforward. In a Analyser, place DNA and a storage disc and after 3 seconds, you'll get a storage disc with DNA imprinted on it. Every DNA disc has 5 uses.
 
 6. Step six is the second last step, which is simply in a DNA Injector, place the DNA Disc and a chicken's egg and after 3 seconds, you'll get an egg or spawn. This will damage the disc by one.
