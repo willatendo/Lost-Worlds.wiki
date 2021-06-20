@@ -40,6 +40,22 @@ Road and Paths:
 * Dirt Road - Block, Raised
 * Paved Road - Block, Raised
 
+![](https://imagizer.imageshack.com/img922/576/RUPKIT.png)
+
+Pavement
+
+![](https://imagizer.imageshack.com/img924/7172/9mMclM.png)
+
+Gravel Road
+
+![](https://imagizer.imageshack.com/img923/1604/3ECOUX.png)
+
+Dirt Road
+
+![](https://imagizer.imageshack.com/img924/2095/G0Y50W.png)
+
+Paved Road
+
 Roofing:
 * Tile - Block, Stairs, Slab
 * Thatch - Block
