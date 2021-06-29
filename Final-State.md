@@ -1,6 +1,6 @@
 # Overview:
 
-The Lost Worlds mod will not be forever. I will guarantee. 4 major updates, 1.0.0, 2.0.0, 3.0.0, and 4.0.0. Initial release 1.0.0 (1.18) will be the bulk of the paleontology and park building side of the mod, as well as time-travelling. Release 2.0.0 (1.19) will be the Time Update. It will add all-new challenges ending with a final battle. Release 3.0.+0 (1.20) will be the Archaeology Update. And, lastly, Release 4.0.0 (1.21) will be the last major release for the mod. This will be the Genetic Update. After update 4.0.0, the only updates to the game will be bug-fixes and updating to the latest Minecraft release.
+The Lost Worlds mod will not be forever. I will guarantee 4 major updates, 1.0.0, 2.0.0, 3.0.0, and 4.0.0. Initial release 1.0.0 (1.18) will be the bulk of the paleontology and park building side of the mod, as well as time-travelling. Release 2.0.0 (1.19) will be the Time Update. It will add all-new challenges ending with a final battle. Release 3.0.+0 (1.20) will be the Archaeology Update. And, lastly, Release 4.0.0 (1.21) will be the last major release for the mod. This will be the Genetic Update. After update 4.0.0, the only updates to the game will be bug-fixes and updating to the latest Minecraft release.
 
 # What to Expect:
 
